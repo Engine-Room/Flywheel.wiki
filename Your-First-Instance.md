@@ -96,8 +96,6 @@ with the light data at the given position.
 
 And so now your class looks like this:
 ```java
-import com.jozufozu.flywheel.core.materials.model.ModelData;
-
 public class MyBlockInstance extends TileEntityInstance<MyBlockEntity> {
 
     private final ModelData model;
